@@ -1,0 +1,30 @@
+<view class="page-body">
+  <view class="button-sp-are">
+  <button type="primary" size="mini"  bindtap="onClickOpen">开猫</button>
+  <button type="warn" size="mini"  bindtap="onClickOff">关猫</button>
+  </view>
+  <view class='line'></view>
+  <view class = "setInterval">
+    <text>设置新的浇猫间隔:</text>
+    <input type="text" placeholder="单位为小时" model:value="{{interval}}"></input>
+    <button type ="default" size="mini" bind:tap="changeInterval">更改间隔</button>
+  </view>
+  <view></view>
+  <view class = "setInterval">
+    <text>设置新的浇猫时长:</text>
+    <input type="text" placeholder="单位为秒" model:value="{{duration}}"></input>
+    <button type ="default" size="mini" disabled="{{btn_disable}}" bind:tap="changeDuration">更改时长</button>
+  </view>
+  <view class='line'></view>
+  <view>
+  <text>目前浇猫间隔：</text> <text>{{sync_interval}} 小时</text>
+  <text>\n目前浇猫时长：</text> <text>{{sync_duration}} 秒</text>
+  <text>\n上次浇猫时间： </text><text>{{sync_last_water}}</text>
+  </view>
+  <view class='line'></view>
+</view>
+  <footer>{{callback-msg}}</footer>
+  
+
+
+

@@ -1,0 +1,60 @@
+/* pages/login/login.wxss */
+.swiper{
+  width: 100%;
+  height: 600rpx;
+}
+
+.title{
+  display:flex;
+  font-size: larger;
+}
+
+.image{
+  width:100%;
+  height:600rpx;
+}
+
+.container{
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding-top: 100rpx;
+  width: 80%;
+  margin-left: 20rpx;
+}
+
+.inputRow{
+  margin-top: 150rpx;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 20rpx;
+  border-bottom: .5px solid rgba(0, 0, 0, 0.1);
+}
+ 
+.inputRow1{
+  margin-top: 50rpx;
+  display: flex;
+  flex-direction: row;
+  padding-bottom: 20rpx;
+  border-bottom: .5px solid rgba(0, 0, 0, 0.1);
+}
+ 
+.phone_number{
+  margin-left:40rpx;
+}
+ 
+.content1{
+  text-align: center; 
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin: 10rpx;
+}
+ 
+.buttonStyle{
+  margin-top: 50rpx;
+}
+ 
+.place{
+  font-style: italic;
+}

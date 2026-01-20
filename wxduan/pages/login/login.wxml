@@ -1,0 +1,16 @@
+<!--pages/login/login.wxml-->
+<view class = "container">
+  <view class="title">浇猫登录</view>
+  <image src="cat.jpg" alt=""></image>
+  <view class="inputRow1">
+    <view>账号:\t </view>
+    <input type="text" model:value="{{userName}}" placeholder="请输入账号"></input>
+  </view>
+  <view class = "inputRow1">
+    <text>密码: \t</text>
+    <input type="text" password="True" model:value="{{userPass}}" placeholder="请输入密码"></input>
+  </view>
+
+  <button class="buttonStyle" type="primary" bindtap="login">登录</button>
+
+</view>
